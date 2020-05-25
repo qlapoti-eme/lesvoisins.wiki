@@ -31,7 +31,7 @@ User Stories:
 5) En tant qu'utilisateur
    je peux être informé de mon rendez-vous solidaire et recevoir les informations nécessaires à la tenue de ce 
    rdv
-   afin de réserver le créneau dans mon agenda et d'avoir les liens d'accès ou numéro de tel
+   afin de réserver le créneau dans mon agenda et de recevoir les liens d'accès 
 
 6) En tant qu'utilisateur
    je peux chater avec mon voisin solidaire
