@@ -4,6 +4,9 @@
 
 ==>LVS relient les citoyens engagés pour construire ensemble une société inclusive et durable, en tissant des liens robustes, bienveillants et solidaires<==
 
+« par l’expérience, la formation, l’information, nous augmentons nos capacités de Voisins »
+
+
 
 *Agir avec LVS*
 
