@@ -4,12 +4,53 @@
 
 > par l’expérience, la formation, l’information, nous augmentons nos capacités de Voisins!
 
-thématiques:
+**FOCUS **services à distance - thématiques:
 - formations en ligne: aide aux devoirs, tutos musique, 
 - discussions/activités en ligne: échanges linguistiques, préparation de plats, littéraire
 - jeux en ligne
 
+User Stories:
 
-**FOCUS **services à distance
+1) En tant que visiteur
+   je peux prendre connaissance des services à distance proposés par l'application
+   afin de choisir le service qui correspond à mes besoins
+
+3) En tant qu'utilisateur solidaire
+   je peux proposer des créneaux horaires et des thématiques
+   afin de partager mes disponibilités et mes intérêts
+
+3) En tant qu'utilisateur
+   je peux choisir une thématique et réserver un créneau horaire 
+   afin d'être mis en relation avec un "voisin" ayant les mêmes centres d'intérêts que moi
+
+
+4) En tant qu'utilisateur solidaire
+   je peux accepter, refuser ou proposer un autre créneau
+   afin de valider ou non la réservation 
+
+5) En tant qu'utilisateur
+   je peux être informé de mon rendez-vous solidaire et recevoir les informations nécessaires à la tenue de ce 
+   rdv
+   afin de réserver le créneau dans mon agenda et d'avoir les liens d'accès ou numéro de tel
+
+6) En tant qu'utilisateur
+   je peux chater avec mon voisin solidaire
+   afin de commencer à prendre contact
+
+7) En tant qu'utilisateur
+   je peux avoir accès à un tableau récapitulatif de mes rdvs solidaires
+   afin de pouvoir les avoir en tête, les modifier, supprimer...
+
+8) En tant qu'utilisateur,
+   je peux ajouter un voisin à mon réseau
+   afin de garder contact et si je le souhaite reprogrammer un rdv avec ce voisin en direct
+
+
+
+
+   
+
+
+
 
 
